@@ -27,6 +27,7 @@ Recognize a buy as expired and/or removing expired buys from BuyRepo
 ### Possible Solution:
 - When creating a buy, set up a db trigger to auto-remove the entry after 60 sec. 
   - Is this possible?
+  - Don't really like the idea of business requirements being in the db. Ex. if the 60 sec changed to 90 seconds, we'd have to change it in the codebase as well as the DB (which could possibly get missed and be hard to debug).
 - Use the buy entries timestamp to determine if expired. 
   - Could possibly remove expired entries when you notice them, but it’ll likely still leave a lot of expired entries which could fill up the db over time.
   - Transaction server could handle the deletion by creating a thread for deleting the entry immediately after entry creation (could tie into re-quote requirement).

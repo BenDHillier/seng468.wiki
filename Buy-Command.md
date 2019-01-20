@@ -8,7 +8,7 @@ Can’t send the multiple quote responses through a normal connection.
 
 - Race Condition: User sends buy commit/cancel just before 60 seconds is up but doesn’t reach db before the quote expires
 
-- Client Side: Ideally this solution should not depend on the web client doing anything.
+- Client Side: Ideally this solution should not depend on the web client doing anything. In fact since this is a business requirement, and we want all business logic in the transaction server, this should all be done using the transaction server.
 
 - Accurate Quote: Since the COMMIT BUY command only takes the userid and automatically selects the most recently executed buy, we need to take great care to ensure the user is provided with the correct quote for what they will be buying.
 

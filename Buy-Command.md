@@ -15,9 +15,9 @@ Can’t send the multiple quote responses through a normal connection.
 ### Possible Solutions:
 - WebSockets: Open up a websocket that will respond with new quotes every sixty seconds. Will likely want to cancel the buy if user disconnects from socket (I believe the prof said if user disconnects it is ok to cancel the buy but we may want to double check that). This will place a heavier load on the server since a connection must be kept open until the buy has been completed.
 
-- Multiple requests: After receiving a buy response, client waits 60 sec and then sends a buy update request. Less heavy load on the server, but may not work properly with the workload file.
+- Multiple requests: After receiving a buy response, client waits 60 sec and then sends a new buy request. Less heavy load on the server, but may not work properly with the workload file, and client would contain business logic which is not ideal.
 
-- Hybrid: Client has socket connection to web server. Web server does multiple requests to transaction server. Less load on the transaction server and should probably still work with the workload files. 
+- Hybrid (Current preferred solution): Client has socket connection to web server. Web server does multiple requests to transaction server. Less load on the transaction server, keeps business logic out of web client, and should (probably) still work with the workload files. 
 
 - Server auto-updates: Server creates thread that waits 60 seconds before getting new quote which is written to db. Web client automatically sends a request every 60 seconds to look at what the new quote is.
 

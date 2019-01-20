@@ -1,5 +1,3 @@
-# Buy Command
-
 ## Description
 when user sends a BUY, we need to give them the quote for the specified stock symbol, and then every 60 seconds that they do not COMMIT or CANCEL the BUY we need to give them a new quote. 
 

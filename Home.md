@@ -17,20 +17,20 @@
 
 [CancelBuy Command (TODO)](https://github.com/BenDHillier/seng468/wiki/CancelBuy-Command)
 
-[SELL Command](https://github.com/BenDHillier/seng468/wiki/Sell-Command)
+[SELL Command (TODO)](https://github.com/BenDHillier/seng468/wiki/Sell-Command)
 
-[CANCEL_SELL Command](https://github.com/BenDHillier/seng468/wiki/CancelSell-Command)
+[CANCEL_SELL Command (TODO)](https://github.com/BenDHillier/seng468/wiki/CancelSell-Command)
 
 [DUMPLOG Command](https://github.com/BenDHillier/seng468/wiki/Dumplog-Command)
 
 [Logging decisions](https://github.com/BenDHillier/seng468/wiki/LoggingDecisions)
 
-[Trigger decisions](https://github.com/BenDHillier/seng468/wiki/TriggerDecisions)
+[Trigger decisions (TODO)](https://github.com/BenDHillier/seng468/wiki/TriggerDecisions)
 
-[Database decisions](https://github.com/BenDHillier/seng468/wiki/DatabaseDecisions)
+[Database decisions (TODO)](https://github.com/BenDHillier/seng468/wiki/DatabaseDecisions)
 
-[Major issues](https://github.com/BenDHillier/seng468/wiki/MajorIssues)
+[Major issues (TODO)](https://github.com/BenDHillier/seng468/wiki/MajorIssues)
 
-[Tentative plans for 2, 10, 45, 100, 1000 user workloads](https://github.com/BenDHillier/seng468/wiki/TentativeWorkloads)
+[Tentative plans for 2, 10, 45, 100, 1000 user workloads (TODO)](https://github.com/BenDHillier/seng468/wiki/TentativeWorkloads)
 
 [Workload Generator](https://github.com/BenDHillier/seng468/wiki/Workload-Generator)

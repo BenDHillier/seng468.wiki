@@ -1,4 +1,5 @@
 ## Description
+How the team decided to handle implementation of the ADD command sent from client side for Milestone 1 requirements.
 
 ### Problem (Milestone 1) 
 Based on a REST based "ADD" command sent from a client, how will the ADD command be handled and processed on the transaction server?

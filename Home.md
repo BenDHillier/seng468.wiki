@@ -1,7 +1,29 @@
-Welcome to the seng468 wiki!
+### Project documentation and wiki for the UVIC Winter 2019 SENG468 "DayTrading" project
+
+#### Please see "Architecture and Design Decisions" for MILESTONE 1 documentation requirements
 
 [Architecture and Design Decisions (Feb 1st Milestone)](https://github.com/BenDHillier/seng468/wiki/Architecture-Decisions-(Prototype-Feb-1st-Milestone))
 
-[Buy Command](https://github.com/BenDHillier/seng468/wiki/Buy-Command)
+[ADD Command](https://github.com/BenDHillier/seng468/wiki/Add-Command)
+
+[BUY Command](https://github.com/BenDHillier/seng468/wiki/Buy-Command)
+
+[CANCEL_BUY] Command](https://github.com/BenDHillier/seng468/wiki/CancelBuy-Command)
+
+[SELL Command](https://github.com/BenDHillier/seng468/wiki/Sell-Command)
+
+[CANCEL_SELL Command](https://github.com/BenDHillier/seng468/wiki/CancelSell-Command)
+
+[DUMPLOG Command](https://github.com/BenDHillier/seng468/wiki/Dumplog-Command)
+
+[Logging decisions](https://github.com/BenDHillier/seng468/wiki/LoggingDecisions)
+
+[Trigger decisions](https://github.com/BenDHillier/seng468/wiki/TriggerDecisions)
+
+[Database decisions](https://github.com/BenDHillier/seng468/wiki/DatabaseDecisions)
+
+[Major issues](https://github.com/BenDHillier/seng468/wiki/MajorIssues)
+
+[Tentative plans for 2, 10, 45, 100, 1000 user workloads](https://github.com/BenDHillier/seng468/wiki/TentativeWorkloads)
 
 [Workload Generator](https://github.com/BenDHillier/seng468/wiki/Workload-Generator)

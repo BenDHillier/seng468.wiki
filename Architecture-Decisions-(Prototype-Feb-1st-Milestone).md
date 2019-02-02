@@ -1,6 +1,8 @@
 ## Description
 The design decisions for rapid prototyping a working solution for the February 1st Milestone.
 
+![](https://github.com/BenDHillier/seng468/blob/master/phase1_architecture.png)
+
 ### Problem
 What language and/or framework will be the best fit for this type of prototype, and potentially the final product?
 

@@ -15,7 +15,7 @@
 
 [BUY Command](https://github.com/BenDHillier/seng468/wiki/Buy-Command)
 
-[CANCEL_BUY Command](https://github.com/BenDHillier/seng468/wiki/CancelBuy-Command)
+[CancelBuy Command (TODO)](https://github.com/BenDHillier/seng468/wiki/CancelBuy-Command)
 
 [SELL Command](https://github.com/BenDHillier/seng468/wiki/Sell-Command)
 

@@ -1,6 +1,6 @@
 **Run a spring boot project from docker**<br>
 Get a spring boot project up and running properly.
-Create a Dockerfile in the spring root project.
+Create a Dockerfile in the spring boot project root (same level as pom.xml).
 Build a tagged docker image: ./mvnw install dockerfile:build
 Note the **repository** and **tag** name: sudo docker image ls
 Run the docker image: docker run -p 8080:8080 -t <repository_name>

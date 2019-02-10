@@ -13,4 +13,4 @@ Get an existing docker image ready for export: sudo docker save -o ./docker_imag
 Move the docker_image_name.tar file to a machine of your choice where docker is installed.<br>
 Load the docker_image_name.tar into docker: docker load -i /some_dir/docker_image_name.tar<br>
 Notice the repo name: sudo docker image ls<br>
-Run the loaded docker image: sudo docker run -p 8080:8080 -t springio/spring-boot-docker-test<p>
+Run the loaded docker image: sudo docker run -p 8080:8080 -t <repository_name><p>

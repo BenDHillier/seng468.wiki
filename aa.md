@@ -1,3 +1,4 @@
+```
 String s = String.format("<quoteServer>" + 
                     "<transactionNum>{}</transactionNum>" + 
                     "<timestamp>{}</timestamp>" + 
@@ -9,3 +10,4 @@ String s = String.format("<quoteServer>" +
                     "<cryptoKey></cryptoKey>" + 
                     "</quoteServer>");
             xmlLogEvent(s);
+```
